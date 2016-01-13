@@ -13,3 +13,5 @@ Web.config가 있을 것입니다(View쪽에도 Web.config가 있으니 유의)
 
 <add name="WebDbContext" providerName="System.Data.SqlClient" connectionString="Data Source=221.144.139.21,22214;Password=Sb11011101;Persist Security Info=True;User ID=sa;Initial Catalog=BIZONESHOT_LIGHT;" />
     <add name="DareDbContext" providerName="System.Data.SqlClient" connectionString="Data Source=221.144.139.21,22214;Password=Sb11011101;Persist Security Info=True;User ID=sa;Initial Catalog=SMARTE;" />
+
+ㅇ
