@@ -3,14 +3,13 @@ delete from dbo.QUES_COMP_EXTENTION;
 
 delete from dbo.QUES_COMP_INFO;
 
-
 delete from dbo.RPT_MENTOR_COMMENT;
 
 delete from dbo.RPT_MASTER;
 
-delete from dbo.QUES_MASTER;
-
 delete from dbo.QUES_OGRAN_ANALYSIS;
+
+delete from dbo.QUES_MASTER;
 
 delete from dbo.QUES_RESULT1;
 
@@ -54,8 +53,8 @@ delete from dbo.SC_QA;
 delete from dbo.SC_QCL;
 
 delete from dbo.SC_REQ_DOC_FILE;
-delete from dbo.SC_REQ_DOC;
 
+delete from dbo.SC_REQ_DOC;
 
 delete from dbo.SC_USR_RESUME;
 
@@ -64,3 +63,4 @@ delete from dbo.SC_COMP_INFO where REG_ID = 'sysadmin';
 delete from dbo.SC_USR where LOGIN_ID != 'sysadmin';
 
 delete from dbo.SC_BIZ_TYPE;
+
