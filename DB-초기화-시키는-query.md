@@ -42,6 +42,7 @@ delete from dbo.SC_MENTORING_FILE_INFO;
 delete from dbo.SC_MENTORING_REPORT;
 
 delete from dbo.SC_MENTORING_TR_FILE_INFO;
+
 delete from dbo.SC_MENTORING_TOTAL_REPORT;
 
 delete from dbo.SC_BIZ_WORK;
